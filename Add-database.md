@@ -18,6 +18,8 @@
 - `sqlalchemy` 
 - `sqlmodel` - позволяет использовать стандартные модели pydantic для описания моделей из базы данных
 
+[SQLmodel](https://sqlmodel.tiangolo.com/)  
+
 3. Получим с `docker hub` необходимый конфигурационный файл  `docker-compose.yml` и поместим в проект  
 [docker hub](https://hub.docker.com/_/postgres)
 4. Запустить Docker локально `C:\Program Files\Docker\Docker\Docker Desktop.exe`  
